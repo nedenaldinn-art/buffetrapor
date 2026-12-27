@@ -2,8 +2,30 @@ import os, json, time, datetime, requests, yfinance as yf
 from openai import OpenAI
 
 # ============ AYARLAR ============
-BIST_POOL = ["THYAO.IS", "ASELS.IS", "BIMAS.IS", "KCHOL.IS", "EREGL.IS"]
-US_POOL   = ["AAPL", "MSFT", "KO", "JNJ", "GOOGL"]
+BIST_POOL = [
+    "AKBNK.IS", "ARCLK.IS", "ASELS.IS", "BIMAS.IS", "BRISA.IS",
+    "CCOLA.IS", "CIMSA.IS", "EKGYO.IS", "EREGL.IS", "FROTO.IS",
+    "GARAN.IS", "HEKTS.IS", "ISCTR.IS", "KCHOL.IS", "KOZAA.IS",
+    "KOZAL.IS", "KRDMD.IS", "ODAS.IS", "OTKAR.IS", "PETKM.IS",
+    "PGSUS.IS", "SAHOL.IS", "SASA.IS", "SISE.IS", "TAVHL.IS",
+    "TCELL.IS", "THYAO.IS", "TOASO.IS", "TUPRS.IS", "YKBNK.IS",
+]
+
+US_POOL = [
+    # S&P 50
+    "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "BRK-B", "JPM", "V",
+    "UNH", "XOM", "JNJ", "WMT", "MA", "PG", "HD", "CVX", "MRK", "ABBV",
+    "KO", "PEP", "AVGO", "COST", "ADBE", "CRM", "MCD", "BAC", "TMO", "ACN",
+    "CSCO", "ABT", "LIN", "DIS", "WFC", "VZ", "ADI", "QCOM", "TXN", "NEE",
+    "PM", "IBM", "GE", "CAT", "INTU", "AMGN", "SPGI", "NOW", "UNP", "RTX",
+    # Nasdaq seçki
+    "NFLX", "AMD", "INTC", "MU", "LRCX", "AMAT", "ASML", "BKNG", "ISRG", "GILD",
+    "ADP", "MDLZ", "PANW", "SNPS", "CDNS", "CRWD", "MELI", "PYPL", "SBUX", "MAR",
+    "ORLY", "CTAS", "ABNB", "WDAY", "DASH", "TEAM",
+    # Dow 30 ek
+    "AXP", "BA", "GS", "HON", "MMM", "NKE", "SHW", "TRV",
+]
+
 WATCHLIST_FILE = "watchlist.json"
 
 TELEGRAM_TOKEN   = os.environ["TELEGRAM_BOT_TOKEN"]
