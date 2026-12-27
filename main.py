@@ -245,11 +245,13 @@ def send_telegram(text, parse_mode="Markdown"):
             "text": chunk,
             "parse_mode": parse_mode,
         }, timeout=30)
+        print("Telegram yanıtı:", r.status_code, r.text)
         if r.status_code != 200 and parse_mode:
-            requests.post(url, data={
+            r2 = requests.post(url, data={
                 "chat_id": TELEGRAM_CHAT_ID,
                 "text": chunk,
             }, timeout=30)
+            print("Telegram yedek yanıtı:", r2.status_code, r2.text)
 
 # ============ ANA AKIŞ ============
 def main():
