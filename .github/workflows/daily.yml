@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
@@ -30,4 +32,8 @@ jobs:
           git config user.name  "rapor-bot"
           git config user.email "rapor-bot@users.noreply.github.com"
           [ -f watchlist.json ] && git add watchlist.json || true
-          git diff --staged --quiet || (git commit -m "watchlist: $(date -u +%F)" && git push)
+          git diff --staged --quiet || (
+            git commit -m "watchlist: $(date -u +%F)"
+            git pull --rebase origin main
+            git push
+          )
