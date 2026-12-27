@@ -88,5 +88,55 @@
       }
     ],
     "last_report_date": "2026-06-30"
+  },
+  "ARCLK.IS": {
+    "history": [
+      {
+        "date": "2026-12-27",
+        "metrics": {
+          "ticker": "ARCLK.IS",
+          "price": 55.5,
+          "roe": -11.9,
+          "roic": 13.3,
+          "debt_equity": 3.35,
+          "current_ratio": 0.97,
+          "fcf": 5334967000.0,
+          "ncav_ps": -208.61,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU: • ROE = -%11.9 (negatif)  \n• Borç/Özsermaye = 3.35 (yüksek)  \n• Cari Oran = 0.97 (düşük)  \n• Serbest Nakit Akışı = 5.33 Milyar TL (pozitif)  \nOWNER_EARNINGS_NOTU: FCF pozitif olsa da, negatif ROE ve yüksek borç seviyesi, sürdürülebilir owner earnings’in desteklenmediğini gösteriyor.  \nGEREKÇE: Şirketin kârlılığı zayıf ve finansal yapısı riskli; ekonomik hendek oluşturacak güçlü bir rekabet avantajı görünmüyor.  \nİZLEME_NOTU:",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: C | Negatif ROE, düşük ROIC ve yüksek borç/özsermaye oranı işin temel kalitesini zayıflatıyor.  \nKALDIRAÇ_KONTROLÜ: ROE negatif olduğu için kaldıraç bir pozitif sürükleyici değil, aksine borç yükü getirileri eritecek.  \nTERSİNE_DÜŞÜNME:  \n1. Yüksek borç/özsermaye oranı (%335) faiz ödemelerinde artış ve temerrüt riskine yol açabilir.  \n2. Negatif ROE (%‑11,9) işletmenin özsermayesine değer katmadığını, kâr üretmediğini gösterir.  \n3. Cari oran 0,97 olması likidite sıkıntısına işaret eder; kısa vadeli yükümlülükleri karşılamakta zorlanabilir.  \nGEREKÇE: Şirketin kârlılık ve sermaye verimliliği beklentilerin çok altında ve finansal yapısı riskli. Bu kombinasyon, uzun vadeli sürdürülebilir büyüme ve değer yaratma potansiyelini ciddi şekilde kısıtlar.  \nİZLEME_NOTU:",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -208.61, fiyat/NCAV = -0.27, cari oran = 0.97  \nGEREKÇE: NCAV/hisse negatif (-208.61) ve cari oran 0.97 (<2)  \nİZLEME_NOTU:"
+        }
+      }
+    ],
+    "last_report_date": "2025-12-31"
+  },
+  "CRM": {
+    "history": [
+      {
+        "date": "2026-12-27",
+        "metrics": {
+          "ticker": "CRM",
+          "price": 156.67,
+          "roe": 12.6,
+          "roic": 12.9,
+          "debt_equity": 0.29,
+          "current_ratio": 0.76,
+          "fcf": 14402000000.0,
+          "ncav_ps": -26.85,
+          "price_to_ncav": null,
+          "report_date": "2026-01-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: %12.6 (hedefin %15 altında)  \n- Debt/Equity: 0.29 (0.5’in altında)  \n- Current Ratio: 0.76 (1’in altında, likidite sıkıntısı)  \n- FCF: $14.4 Milyar (pozitif)  \n\nOWNER_EARNINGS_NOTU: FCF güçlü ve pozitif, ancak düşük ROE ve zayıf likidite, özkaynak getirisiyle uyumlu değil.  \n\nGEREKÇE: ROE hedefin altında ve cari oran 1’in altında olduğu için sermaye verimliliği ve kısa vadeli likidite riski yüksek. Fiyat/FCF oranı yüksek, bu da şirketin şu an pahalı olduğunu gösteriyor.",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: C | Şirketin ROIC ve ROE değerleri %15’in altında, likidite oranı düşük ve NCAV negatif, bu da sürdürülebilir kaliteyi sorgulatıyor.  \nKALDIRAÇ_KONTROLÜ: ROE, düşük borç/özsermaye oranı nedeniyle kaldıraçtan kaynaklanmıyor; daha çok kârlılık sınırlamalarıyla ilgili.  \nTERSİNE_DÜŞÜNME:  \n- Gelir ve pazar payının rekabet ve ekonomik yavaşlamadan etkilenerek düşmesi.  \n- Düşük cari oran (0.76) nedeniyle kısa vadeli likidite sıkıntısı yaşanması ve operasyonel aksaklıklar.  \n- Negatif NCAV ve düşük değerleme metrikleri, hisse fiyatının temelde aşırı değerlenmiş olmasına yol açması.  \nGEREKÇE: CRM, güçlü bir marka olmasına rağmen temel finansal göstergeleri yatırım kalitesini desteklemiyor. Kaldıraç düşük olsa da, düşük kârlılık ve likidite riskleri, uzun vadeli değer yaratma potansiyelini sınırlıyor.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -26.85, fiyat/NCAV = -5.84, cari oran = 0.76  \nGEREKÇE: NCAV negatif ve cari oran 2’nin altında.  \nİZLEME_NOTU:"
+        }
+      }
+    ],
+    "last_report_date": "2026-01-31"
   }
 }
