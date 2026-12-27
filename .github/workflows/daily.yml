@@ -27,7 +27,7 @@ jobs:
           GROQ_API_KEY:       ${{ secrets.GROQ_API_KEY }}
         run: python main.py
 
-         - name: Takip listesini kaydet
+      - name: Takip listesini kaydet
         run: |
           git config user.name  "rapor-bot"
           git config user.email "rapor-bot@users.noreply.github.com"
