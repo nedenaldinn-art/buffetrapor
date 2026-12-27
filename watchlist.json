@@ -1,0 +1,52 @@
+{
+  "ASELS.IS": {
+    "history": [
+      {
+        "date": "2026-12-27",
+        "metrics": {
+          "ticker": "ASELS.IS",
+          "price": 364.25,
+          "roe": 12.0,
+          "roic": 12.3,
+          "debt_equity": 0.17,
+          "current_ratio": 1.39,
+          "fcf": 10733502000.0,
+          "ncav_ps": -1.06,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: BEKLE  \n\nBİLANÇO_NOTU:  \n- ROE: %12.0 (hedefin %15 üzeri olması isteniyor)  \n- Borç/Özsermaye: 0.17 (0.5’in çok altında)  \n- Cari Oran: 1.39 (likidite yeterli)  \n- Serbest Nakit Akışı (FCF): 10,733,502,000 TRY (pozitif ve güçlü)  \n\nOWNER_EARNINGS_NOTU: Şirket, yüksek ve istikrarlı serbest nakit akışı üreterek owner earnings’i destekliyor; bu da kârın nakit temelli sürdürülebilirliğini gösteriyor.  \n\nGEREKÇE: ROE hedefin altında olduğu için uzun vadeli getiri beklentisi yetersiz, ancak düşük borç seviyesi ve güçlü nakit üretimi olumlu. Ekonomik hendek (savunma sektörü ve devlet destekli sözleşmeler) mevcut, fakat getirilerin artırılması gerekiyor.  \n\nİZLEME_NOTU: ROE’nin %15 ve üzeri seviyeye yükselmesi ve en az iki ardışık yıl bu seviyeyi koruması durumunda “AL” kararına geçilir.",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: B | ROIC ve ROE orta seviyede, büyüme potansiyeli sınırlı.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, düşük borçla elde ediliyor.  \nTERSİNE_DÜŞÜNME:  \n1) Kârlılığın düşük kalması ve sektörde artan rekabet, marjları daha da eritebilir.  \n2) Türkiye’nin savunma bütçesinde olası kesintiler, ana gelir kaynağını zayıflatabilir.  \n3) Döviz kuru dalgalanmaları ve yüksek enflasyon, net cari varlık değerini negatif yapabilir.  \nGEREKÇE: Şirketin finansal kaldıraç yapısı sağlam olsa da, ROIC 15 % altında ve ROE sadece %12, sürdürülebilir üstün getiri üretme kapasitesini sorgulatıyor. Bu koşullarda, daha yüksek kalite ve getiri profiline sahip alternatiflere yönelmek daha akıllıca.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: -1.06, -343.64, 1.39  \nGEREKÇE: NCAV/hisse = -1.06; fiyat/NCAV = -343.64; cari oran = 1.39"
+        }
+      }
+    ],
+    "last_report_date": "2025-12-31"
+  },
+  "MSFT": {
+    "history": [
+      {
+        "date": "2026-12-27",
+        "metrics": {
+          "ticker": "MSFT",
+          "price": 466.63,
+          "roe": 30.2,
+          "roic": 35.3,
+          "debt_equity": 0.13,
+          "current_ratio": 1.23,
+          "fcf": 66987000000.0,
+          "ncav_ps": -14.58,
+          "price_to_ncav": null,
+          "report_date": "2026-06-30"
+        },
+        "decisions": {
+          "Buffett": "KARAR: BEKLE  \nBİLANÇO_NOTU: • ROE = %30.2 (15% üzeri)  \n• Borç/Özsermaye = 0.13 (0.5’in çok altında)  \n• Serbest Nakit Akışı = $66.99 Milyar (pozitif)  \n• Cari Oran = 1.23 (kısa vadeli likidite yeterli)  \nOWNER_EARNINGS_NOTU: Şirket, güçlü işletme nakit akışı üreterek owner earnings’i rahatça destekliyor; FCF, net gelirden çok daha yüksek bir seviyede.  \nGEREKÇE: Microsoft, yüksek ROE, düşük borç seviyesi ve sürdürülebilir FCF ile sağlam bir ekonomik hendek (marka, bulut ekosistemi, ağ etkileri) sunuyor. Ancak hisse fiyatı mevcut kazanç ve nakit üretimine göre yüksek, bu da değerleme riskini artırıyor.  \nİZLEME_NOTU: (BEKLE ise) Hisse fiyatı $350’nin altına düşerse veya fiyat/FCF oranı 10’un altına gerilerse AL kararına geçilir.",
+          "Munger": "KARAR: AL\nKALİTE_NOTU: A | Microsoft’ın yüksek ROIC (35.3 %) ve düşük borç/özsermaye oranı (0.13) sürdürülebilir rekabet avantajını ve güçlü nakit akışını gösteriyor.\nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, çünkü düşük borç seviyesine rağmen %30.2 ROE, yüksek sermaye getirisiyle sağlanıyor.\nTERSİNE_DÜŞÜNME:\n1. Antitröst ve veri gizliliği düzenlemeleriyle karşılaşabilecek olası büyük para cezaları.\n2. AI‑odaklı rekabetin hızlanması ve bulut hizmetlerinde fiyat baskısının marjları erozyona uğratması.\n3. Küresel ekonomik durgunlukta kurumsal BT harcamalarının kesintiye uğraması, gelir büyümesini yavaşlatması.\nGEREKÇE: Microsoft, güçlü denge tablosu ve yüksek serbest nakit akışıyla uzun vadeli bir iş kalitesine sahiptir. Ancak, dışsal düzenleyici riskler ve teknolojik değişim baskısı, beklenmedik değer kayıplarına yol açabilir.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -14.58, fiyat/NCAV = N/A (negatif NCAV), cari oran = 1.23  \nGEREKÇE: NCAV negatif olduğundan güvenlik marjı yoktur, cari oran 2’nin altında.  \nİZLEME_NOTU:"
+        }
+      }
+    ],
+    "last_report_date": "2026-06-30"
+  }
+}
