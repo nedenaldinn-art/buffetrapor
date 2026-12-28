@@ -2,12 +2,12 @@ name: Sabah Raporu
 
 on:
   schedule:
-   - cron: '*/5 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
-  workflows: write
+
 jobs:
   rapor:
     runs-on: ubuntu-latest
@@ -23,19 +23,22 @@ jobs:
       - name: Günlük raporu çalıştır
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
-          GROQ_API_KEY:       ${{ secrets.GROQ_API_KEY }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python main.py
 
-           - name: Takip listesini kaydet
+      - name: Takip listesini kaydet
         run: |
-          git config user.name  "rapor-bot"
-          git config user.email "rapor-bot@users.noreply.github.com"
           if [ -f watchlist.json ]; then
+            cp watchlist.json /tmp/watchlist.json
+            git config user.name "rapor-bot"
+            git config user.email "rapor-bot@users.noreply.github.com"
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/watchlist.json watchlist.json
             git add watchlist.json
-            git diff --staged --quiet || (
+            if ! git diff --cached --quiet; then
               git commit -m "watchlist: $(date -u +%F)"
-              git pull --rebase origin main
-              git push
-            )
+              git push origin main
+            fi
           fi
