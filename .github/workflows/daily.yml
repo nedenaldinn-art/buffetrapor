@@ -2,7 +2,7 @@ name: Sabah Raporu
 
 on:
   schedule:
-    - cron: '30 6 * * 1-5'
+     - cron: '26 7 * * *'
   workflow_dispatch:
 
 permissions:
