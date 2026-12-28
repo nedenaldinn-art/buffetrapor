@@ -80,6 +80,26 @@
           "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: B | Şirket düşük kaldıraç ve sağlam nakit akışı gösterse de, ROIC ve ROE %15’in altında olup, uzun vadeli sürdürülebilir rekabet avantajı kanıtı sınırlı.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, düşük borç/özsermaye oranı sayesinde kâr marjları borçla desteklenmemektedir.  \nTERSİNE_DÜŞÜNME:  \n1. Türkiye ve bölgesel savunma bütçelerinde beklenmedik kesintiler.  \n2. Hızla gelişen savunma teknolojileri karşısında ürünlerin hızla eskiyerek pazar payı kaybetmesi.  \n3. Türk Lirası’nın değer kaybı, dış satılan ürünlerin gelirlerini ve kâr marjlarını erozyona uğratması.  \nGEREKÇE: Şirketin finansal yapısı sağlam olsa da, %15 üzeri bir ROIC hedefi ve güçlü, uzun vadeli bir rekabet avantajı eksikliği, yatırımın cazibesini azaltıyor. Bu nedenle, daha yüksek kalite ve sürdürülebilir kazanç potansiyeli sunan alternatiflere yönelmek daha akıllıca.",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -1.06, fiyat/NCAV = -345.00, cari oran = 1.39  \nGEREKÇE: NCAV negatif (-1.06) ve cari oran 2’nin altında (1.39) → güvenlik marjı yok.  \nİZLEME_NOTU:"
         }
+      },
+      {
+        "date": "2026-12-28",
+        "metrics": {
+          "ticker": "ASELS.IS",
+          "price": 363.25,
+          "roe": 12.0,
+          "roic": 12.3,
+          "debt_equity": 0.17,
+          "current_ratio": 1.39,
+          "fcf": 10733502000.0,
+          "ncav_ps": -1.06,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "**KARAR:** BEKLE  \n\n**BİLANÇO_NOTU:**  \n- Debt/Equity = **0.17** (0.5’in çok altında)  \n- Current Ratio = **1.39** (kısa vadeli likidite yeterli)  \n- Free Cash Flow = **10.733 bilyon TL** (pozitif ve güçlü)  \n- ROE = **%12** (15 % hedefinin altında)  \n\n**OWNER_EARNINGS_NOTU:** Şirket, yıllık **10.7 bn TL** serbest nakit akışı üreterek owner earnings’i destekliyor; nakit üretimi sürdürülebilir görünüyor.  \n\n**GEREKÇE:** ROE hedefin altında ve istikrarlı yüksek kârlılık kanıtı eksik; ancak düşük borç yapısı ve savunma sektöründeki yüksek giriş bariyerleri (ekonomik hendek) olumlu. Fiyat mevcut seviyede yüksek olabilir, bu yüzden ROE’nin iyileşmesi beklenmeli.  \n\n**İZLEME_NOTU:** ROE’nin **%15** üzerine çıkması veya FCF/owner earnings’in **%15** üzeri yıllık büyüme göstermesi durumunda **AL** kararına geçilir. (Ayrıca fiyat/kazanç oranının sektörel ortalamanın altına düşmesi de tetikleyici olabilir.)",
+          "Munger": "KARAR: BEKLE  \nKALİTE_NOTU: B – İşin temel karlılığı (ROIC ≈ 12 %) hedefin altında, fakat borç seviyesi düşük ve likidite makul.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, çünkü debt‑to‑equity oranı sadece 0.17 ve finansal risk sınırlı.  \nTERSİNE_DÜŞÜNME:  \n1. ROIC ve ROE’nin mevcut seviyelerinin yükselmemesi, kârlılığın erozyona uğraması.  \n2. Türkiye savunma bütçesindeki olası kesintiler veya gecikmeler, satış hacmini düşürür.  \n3. Teknoloji ve Ar‑Ge rekabetinde geride kalma, ayrıca döviz kuru dalgalanmaları maliyetleri artırabilir.  \nGEREKÇE: Aselsan güçlü bir savunma moatı taşısa da, finansal veriler uzun vadeli yüksek getiriyi desteklemiyor. Bu yüzden yatırımın onayını vermek yerine, kalite ve kârlılık iyileşene kadar beklemek daha temkinli bir yaklaşım olur.  \nİZLEME_NOTU: (BEKLE ise) ROIC’in ≥ 15 % ve/veya ROE’nin ≥ 15 % seviyesine çıkması, ayrıca fiyat‑NCAV pozitif bir indirim sunması beklenmelidir.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -1.06, fiyat/NCAV = -342.5, cari oran = 1.39  \nGEREKÇE: NCAV negatif ve cari oran 2’nin altında, güvenlik marjı yok."
+        }
       }
     ],
     "last_report_date": "2025-12-31"
@@ -219,6 +239,26 @@
           "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: -%478.4 (negatif ve istikrarsız)  \n- Borç/Özkaynak: -30.62 (özkaynak negatif, borç oranı kabul edilemez)  \n- Cari Oran: 0.95 (1’in altında, likidite zayıf)  \n- NCAV/Pay: -80.42 (negatif, varlık değeri hisseden düşük)  \n\nOWNER_EARNINGS_NOTU: Şirket 7.19  milyar USD serbest nakit akışı üretiyor, bu da güçlü nakit yaratma kapasitesini gösteriyor. Ancak negatif özkaynak ve ROE, owner earnings’in sürdürülebilirliğini gölgelemektedir.  \n\nGEREKÇE: Ekonomik hendek (marka, fiyatlama gücü) güçlü olsa da, temel finansal göstergeler (ROE, borç/özkaynak, cari oran) yatırım için uygun değil. Bu nedenle uzun vadeli bir sahip olarak MCD'yi portföyüne eklemem.",
           "Munger": "KARAR: AL  \nKALİTE_NOTU: A | McDonald's, güçlü marka ve franchise modeliyle yüksek ROIC (>15%) ve büyük serbest nakit akışı sunuyor.  \nKALDIRAÇ_KONTROLÜ: ROE negatif olduğu için kaldıraçtan kaynaklı bir yükseliş yok, aksine performans sorunu var.  \nTERSİNE_DÜŞÜNME:  \n- ROE’nun bu kadar negatif olmasının nedeni beklenmedik büyük zararlar veya muhasebe hatası.  \n- Franchise gelirlerinde uzun vadeli düşüş ve rekabetin artması.  \n- Likidite sıkıntısı (current ratio <1) nedeniyle kısa vadeli borç ödeme zorluğu.  \nGEREKÇE: İş modeli 10 yıl sonra da güçlü kalacak, ancak mevcut finansal raporlamadaki anormallikler risk oluşturuyor. Bu riskler yönetim tarafından hızlıca ele alınırsa yatırım cazip kalır.  \nİZLEME_NOTU:",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -80.42, fiyat/NCAV = -3.57, cari oran = 0.95  \nGEREKÇE: NCAV negatif (-80.42), fiyat/NCAV -3.57 > 0.67, cari oran 0.95 < 2."
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "metrics": {
+          "ticker": "MCD",
+          "price": 287.03,
+          "roe": -478.4,
+          "roic": 23.9,
+          "debt_equity": -30.62,
+          "current_ratio": 0.95,
+          "fcf": 7186000000.0,
+          "ncav_ps": -80.42,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: **‑478.4 %** (hedefin çok altında)  \n- Borç/Özsermaye: **‑30.62** (negatif, ancak net nakit pozisyonu gösteriyor)  \n- Cari Oran: **0.95** (kısa vadeli likidite zayıf)  \n- Serbest Nakit Akışı: **7.186 Milyar USD** (pozitif)  \n\nOWNER_EARNINGS_NOTU: Şirket yılda **7.2 Milyar USD** serbest nakit akışı üretiyor, bu da operasyonel kârı destekliyor ancak ROE’daki büyük negatiflik, özkaynak getirisi konusunda ciddi bir sorun olduğunu gösteriyor.  \n\nGEREKÇE: ROE %15’in çok altında ve negatif olması, özkaynak verimliliğinin yetersiz olduğunu gösterir; ayrıca cari oran <1 kısa vadeli risk yaratır. Bu eksiklikler, ekonomik hendek ve uzun vadeli sahiplik perspektifinde yeterli güven sağlamaz.",
+          "Munger": "KARAR: BEKLE  \nKALİTE_NOTU: B | İş modeli çok güçlü, ancak ROE’nin aşırı negatifliği ve düşük cari oran kaliteyi gölgelemektedir.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, şirketin temel kârlılığındaki düşüşten kaynaklanmaktadır.  \nTERSİNE_DÜŞÜNME:  \n1. İşletme kârının ani düşmesi (ör. işçilik maliyetleri, girdi fiyat artışı)  \n2. Franchisee’lerin finansal sıkıntı yaşaması ve royalty gelirlerinin azalması  \n3. Regülasyon ve sağlık‑gıda standartlarındaki sıkılaşma maliyetleri artırarak marjları erozyona uğratması  \nGEREKÇE: McDonald’s’un marka ve franchise ağı uzun vadede dayanıklı olsa da, mevcut finansal göstergeler (negatif ROE, <1 cari oran) risk sinyali veriyor. Bu nedenle, daha net bir kârlılık ve likidite göstergesi ortaya çıkana kadar beklemek akıllıca.  \nİZLEME_NOTU: (BEKLE) ROE’nin 0 % üzeri ve cari oranının 1,0’ın üzerine çıkması, ayrıca net cari varlık değerinin pozitif olması beklenmelidir.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -80.42, fiyat/NCAV = N/A, cari oran = 0.95  \nGEREKÇE: NCAV negatif, cari oran 0.95 (<2)"
         }
       }
     ],
