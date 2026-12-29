@@ -1345,6 +1345,26 @@
           "Munger": "KARAR: AL  \nKALİTE_NOTU: A | İş modeli düşük maliyetli perakende, yüksek nakit akışı ve sürdürülebilir rekabet avantajı sunuyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil; düşük borç/özsermaye oranı ve ROE’nin ROIC’den daha düşük olması finansal kaldıraç kullanımının sınırlı olduğunu gösterir.  \nTERSİNE_DÜŞÜNME:  \n1. Türk Lirası’nın ciddi devalüasyonu, ithal ürün maliyetlerini artırarak brüt marjları eritebilir.  \n2. Hükümetin perakende sektörü üzerindeki regülasyon ve fiyat kontrolü gibi politikaları, kâr marjlarını kısıtlayabilir.  \n3. Dijital perakende ve e‑ticaretin hızlı yükselişi, BİM’in fiziksel mağaza ağına olan talebi azaltabilir.  \nGEREKÇE: ROIC %18,3 ile yüksek bir sermaye getirisi sağlarken, ROE %11,3 seviyesinde ve düşük borç/özsermaye oranı finansal riskleri sınırlıyor. İş modeli ve nakit akışı, uzun vadeli rekabet avantajı ve sürdürülebilir büyüme vaat ediyor.",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -50.19, fiyat/NCAV = -8.15, cari oran = 1.03  \nGEREKÇE: NCAV per share negatif (-50.19) ve cari oran 1.03 (<2)  \nİZLEME_NOTU:"
         }
+      },
+      {
+        "date": "2026-12-29",
+        "metrics": {
+          "ticker": "BIMAS.IS",
+          "price": NaN,
+          "roe": 11.3,
+          "roic": 18.3,
+          "debt_equity": 0.32,
+          "current_ratio": 1.03,
+          "fcf": 19620346000.0,
+          "ncav_ps": -50.19,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: %11.3 (15% eşik altında)  \n- Debt/Equity: 0.32 (0.5 eşik altında)  \n- Serbest Nakit Akışı (FCF): 19.6 milyar TL (pozitif)  \n- Cari Oran: 1.03 (likidite sınırlı)  \n\nOWNER_EARNINGS_NOTU: Şirket yıllık yaklaşık 19.6 milyar TL serbest nakit akışı üreterek güçlü owner earnings sağlıyor. Bu nakit, işletme sermayesini ve temettü potansiyelini destekliyor.  \n\nGEREKÇE: ROE %15’in altında olduğu için uzun vadeli sahiplik kriterlerini karşılamıyor, bu da kârlılık ve sermaye verimliliği açısından risk oluşturuyor. Borç seviyesi düşük ve nakit üretimi güçlü olsa da, Buffett’in tercih ettiği yüksek ROE seviyesi eksik.  \n\nİZLEME_NOTU:",
+          "Munger": "KARAR: AL  \nKALİTE_NOTU: A | BİM, düşük borçlu, yüksek ROIC ve güçlü nakit akışıyla basit, dayanıklı bir iş modeline sahip.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, düşük borç/özsermaye oranı sayesinde organik olarak elde ediliyor.  \nTERSİNE_DÜŞÜNME:  \n- Türkiye’de ekonomik durgunluk ve yüksek enflasyon tüketici harcamalarını azaltabilir.  \n- Yerel para biriminin değer kaybı maliyetleri artırıp kâr marjlarını eritebilir.  \n- Yoğun rekabet ve yeni girişimler fiyat baskısı yaparak BİM’in düşük fiyat avantajını zayıflatabilir.  \nGEREKÇE: ROIC %18,3 ile sermaye verimliliği yüksek ve borç seviyesi makul. İş modeli temel ihtiyaçları düşük fiyatla sunarak uzun vadeli rekabet avantajı sağlıyor.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -50.19, fiyat/NCAV = NaN, cari oran = 1.03 — sayısal olarak göster  \nGEREKÇE: NCAV negatif ve cari oran 2’nin altında, güvenlik marjı yok.  \nİZLEME_NOTU:"
+        }
       }
     ],
     "last_report_date": "2025-12-31"
