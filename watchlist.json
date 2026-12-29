@@ -943,5 +943,55 @@
       }
     ],
     "last_report_date": "2025-12-31"
+  },
+  "BIMAS.IS": {
+    "history": [
+      {
+        "date": "2026-12-29",
+        "metrics": {
+          "ticker": "BIMAS.IS",
+          "price": NaN,
+          "roe": 11.3,
+          "roic": 18.3,
+          "debt_equity": 0.32,
+          "current_ratio": 1.03,
+          "fcf": 19620346000.0,
+          "ncav_ps": -50.19,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: %11.3  \n- Debt/Equity: 0.32  \n- FCF: 19,620,346,000 TL (pozitif)  \n- Current Ratio: 1.03  \n\nOWNER_EARNINGS_NOTU: Şirket güçlü bir serbest nakit akışı üretiyor; yıllık 19.6 milyar TL likuidite, operasyonel kârlılığın sürdürülebilir olduğunu gösteriyor.  \n\nGEREKÇE: ROE %15’in altında olduğu için uzun vadeli sermaye getirisi beklentisi yetersiz. Borç yapısı düşük ve nakit üretimi sağlam olsa da, yatırımın cazibesi artırmak için kârlılık seviyesinin yükselmesi gerekiyor.  \n\nİZLEME_NOTU: ROE’nin %15’in üzerine çıkması veya fiyat/kazanç oranının (eğer fiyat verisi gelirse) makul bir seviyeye (ör. <12) düşmesi durumunda karar “AL”a değişebilir.",
+          "Munger": "KARAR: AL  \nKALİTE_NOTU: A | ROIC 18.3% ve düşük borç/özsermaye oranı, güçlü nakit akışı ve dayanıklı düşük fiyatlı perakende modeli uzun vadeli rekabet avantajı sağlıyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, düşük debt‑equity (0.32) sayesinde kâr marjları özkaynak performansından geliyor.  \nTERSİNE_DÜŞÜNME:  \n1. Türkiye’de ekonomik durgunluk ve yüksek enflasyon tüketici harcamalarını azaltabilir.  \n2. TL’nin değer kaybı maliyetleri yükseltip, borç geri ödemelerini zorlaştırabilir.  \n3. Rekabetin artması (ör. yeni discount zincirleri) marjları eritebilir ve büyüme hızını yavaşlatabilir.  \nGEREKÇE: İş modeli temel ihtiyaçları düşük fiyatla sunarak kriz dönemlerinde bile talep görür; ayrıca şirketin yüksek ROIC ve güçlü serbest nakit akışı, sermaye tahsisi rasyonelliğini gösterir. Ancak makroekonomik riskler ve rekabet baskısı izlenmelidir.  \nİZLEME_NOTU: -",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -50.19, fiyat/NCAV = NaN, cari oran = 1.03  \nGEREKÇE: NCAV negatif olduğu için güvenlik marjı yoktur."
+        }
+      }
+    ],
+    "last_report_date": "2025-12-31"
+  },
+  "BAC": {
+    "history": [
+      {
+        "date": "2026-12-29",
+        "metrics": {
+          "ticker": "BAC",
+          "price": 47.23,
+          "roe": 10.1,
+          "roic": null,
+          "debt_equity": 1.21,
+          "current_ratio": null,
+          "fcf": 12613000000.0,
+          "ncav_ps": null,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: %10.1 (15% eşik altında)  \n- Borç/Özkaynak: 1.21 (0.5 eşik üzerinde)  \n- Serbest Nakit Akışı (FCF): 12.613 milyar USD (pozitif)  \n- Hisse Fiyatı: 47.23 USD  \n\nOWNER_EARNINGS_NOTU: FCF pozitif ve güçlü bir nakit üretimi gösteriyor, ancak yüksek borç seviyesi özkaynak getirilerini sınırlıyor.  \n\nGEREKÇE: ROE hedefin altında ve borç/özkaynak oranı çok yüksek, bu da finansal risk ve kârlılık sürdürülebilirliğini zayıflatıyor. Ekonomik hendek ve fiyat/performans açısından da çekici bir profil sunmuyor.",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: B – Bank of America güçlü bir dağıtım ağı ve marka sahip, ancak getirileri (ROE ≈ 10 %) düşük ve sürdürülebilir bir ekonomik değere ulaşmak için daha yüksek kâr marjları gerekir.  \nKALDIRAÇ_KONTROLÜ: ROE, borç/özsermaye oranının (1.21) etkisiyle kısmen kaldıraçtan kaynaklanıyor.  \nTERSİNE_DÜŞÜNME:  \n1. **Faiz oranı dalgalanmaları**: Net faiz marjı sıkışırsa kredi kârı azalır ve zarar riski artar.  \n2. **Regülasyon baskısı**: Daha sıkı sermaye ve likidite gereksinimleri kârlılığı eritebilir.  \n3. **Kredi kalitesi bozulması**: Artan temerrütler ve yüksek kredi kayıpları serbest nakit akışını (FCF ≈ 12.6 B) azaltır.  \nGEREKÇE: BAC, büyük bir finansal kurum olmasına rağmen, düşük ROIC/ROE ve orta seviyede kaldıraç, uzun vadeli yüksek getiri vaat etmeyen bir profil çizer. Bu yüzden yatırım yapmaktan kaçınılmalı, ancak koşullar iyileşirse yeniden değerlendirilebilir.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse: N/A, fiyat/NCAV: N/A, cari oran: N/A  \nGEREKÇE: Gerekli bilanço verileri (cari varlıklar, toplam yükümlülükler, imtiyazlı hisse ve hisse sayısı) sağlanmadığı için NCAV ve cari oran hesaplanamıyor; bu nedenle güvenlik marjı değerlendirilemez.  \nIZLEME_NOTU: -"
+        }
+      }
+    ],
+    "last_report_date": "2025-12-31"
   }
 }
