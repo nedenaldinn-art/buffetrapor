@@ -1305,6 +1305,26 @@
           "Munger": "KARAR: BEKLE  \nKALİTE_NOTU: B | ROIC 18.3% güçlü, fakat ROE 11.3% düşük, cari oran 1.03 ve NCAV‑PS negatif olduğu için kalite ortalama.  \nKALDIRAÇ_KONTROLÜ: ROE, %0.32 borç/özsermaye oranı nedeniyle kaldıraçtan kaynaklanmıyor; daha çok iş modelinin kârlılık seviyesinden geliyor.  \nTERSİNE_DÜŞÜNME:  \n1. Türkiye’de yüksek enflasyon ve döviz kuru dalgalanmaları, net kar marjlarını eritebilir.  \n2. Rekabetin artması (ör. diğer discount perakendeciler ve online platformlar) fiyat baskısı yaratıp FCF akışını azaltabilir.  \n3. Negatif net cari varlık (NCAV‑PS) ve düşük cari oran, likidite sıkıntısına ve büyüme sermayesi temininde zorluklara yol açabilir.  \nGEREKÇE: Şirketin sermaye verimliliği (ROIC) etkileyici, ancak düşük ROE ve zayıf likidite göstergeleri kaliteyi sınırlıyor. Kaldıraç düşük olduğu için finansal risk sınırlı, fakat bilanço yapısı ve makro riskler yatırım kararını ertelemeyi hak ediyor.  \nİZLEME_NOTU: (BEKLE ise) ROE'nin 15% üzerine çıkması, cari oranın 1.2’nin üzerine yükselmesi ve NCAV‑PS'nin pozitif olması durumunda alım değerlendirilebilir.",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -50.19, fiyat/NCAV = -8.15, cari oran = 1.03  \nGEREKÇE: NCAV negatif olduğu için güvenlik marjı yoktur."
         }
+      },
+      {
+        "date": "2026-12-29",
+        "metrics": {
+          "ticker": "BIMAS.IS",
+          "price": 409.0,
+          "roe": 11.3,
+          "roic": 18.3,
+          "debt_equity": 0.32,
+          "current_ratio": 1.03,
+          "fcf": 19620346000.0,
+          "ncav_ps": -50.19,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: BEKLE  \nBİLANÇO_NOTU:  \n- ROE: %11.3 (15 % eşik altında)  \n- Debt/Equity: 0.32 (< 0.5)  \n- FCF: 19,620,346,000 TL (pozitif)  \n- Current Ratio: 1.03 (kısa vadeli likidite yeterli)  \n\nOWNER_EARNINGS_NOTU: Şirket, 19,6 bn TL serbest nakit akışı üreterek güçlü owner earnings sağlıyor; bu nakit temettü ve yeniden yatırım için kullanılabilir.  \n\nGEREKÇE: ROE hedefin altında ve ekonomik hendek kanıtı sınırlı olduğu için hemen alım tavsiye edilmiyor. Ancak düşük borç seviyesi ve sağlam nakit üretimi uzun vadeli potansiyel gösteriyor.  \n\nİZLEME_NOTU: ROE'nin %15 ve üzerisine çıkması ve/veya iki yıllık periyotta %13+ seviyelerinde istikrarlı kalması durumunda AL kararına geçilebilir.",
+          "Munger": "KARAR: BEKLE  \nKALİTE_NOTU: A + Düşük maliyetli perakende modeli, yüksek ROIC ve güçlü nakit akışı düşük borçla destekleniyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, çünkü borç/özsermaye oranı düşük ve ROE sadece %11,3 seviyesinde.  \nTERSİNE_DÜŞÜNME:  \n1. Türkiye’de yüksek enflasyon ve döviz kuru dalgalanmaları tüketici harcamalarını azaltabilir.  \n2. Rekabetin artması ve fiyat savaşları marjları eritebilir.  \n3. Regülasyon veya vergi değişiklikleri perakende sektörünü olumsuz etkileyebilir.  \nGEREKÇE: Şirketin temel iş modeli ve finansal göstergeleri kaliteli, ancak makroekonomik belirsizlikler getiriyi gölgeleyebilir. Bu yüzden fiyatın daha cazip bir seviyeye gelmesi ve risk faktörlerinin netleşmesi beklenmeli.  \nİZLEME_NOTU: ROE %12’nin üzerine çıkması ve hisse fiyatının 380 TRY altında olması durumunda alım değerlendirilmeli.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -50.19, fiyat/NCAV = -8.15, cari oran = 1.03  \nGEREKÇE: NCAV negatif ve cari oran 2’nin altında, güvenlik marjı yok."
+        }
       }
     ],
     "last_report_date": "2025-12-31"
