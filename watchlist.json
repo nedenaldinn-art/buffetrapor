@@ -1225,6 +1225,26 @@
           "Munger": "KARAR: BEKLE  \nKALİTE_NOTU: B + ROIC yüksek (18.3%) fakat ROE düşük (11.3%) ve mevcut likidite dar, bu da iş kalitesinde bir belirsizlik yaratıyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, düşük borçla elde ediliyor.  \nTERSİNE_DÜŞÜNME:  \n- Türkiye’de yüksek enflasyon ve döviz kuru dalgalanmaları tüketici harcamalarını azaltabilir.  \n- Rekabetin artması ve e‑ticaretin büyümesi marjları eritebilir.  \n- Operasyonel maliyet artışı (işçilik, lojistik vb.) karlılığı düşürebilir.  \nGEREKÇE: İş modeli uzun vadede dayanıklı olsa da makroekonomik belirsizlikler ve düşük ROE riski mevcut. Bu nedenle yatırım kararı vermeden önce ek veri ve fiyat gelişimi izlenmeli.  \nİZLEME_NOTU: ROE 12% üzeri ve/veya fiyat/kazanç oranı %10 altında olduğunda al.",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -50.19, fiyat/NCAV = -8.15, cari oran = 1.03  \nGEREKÇE: NCAV/hisse negatif (-50.19) ve cari oran 2’nin altında (1.03) → güvenlik marjı yok."
         }
+      },
+      {
+        "date": "2026-12-29",
+        "metrics": {
+          "ticker": "BIMAS.IS",
+          "price": 409.0,
+          "roe": 11.3,
+          "roic": 18.3,
+          "debt_equity": 0.32,
+          "current_ratio": 1.03,
+          "fcf": 19620346000.0,
+          "ncav_ps": -50.19,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: %11.3 (15% üzeri hedefin altında)  \n- Borç/Özsermaye: 0.32 (0.5’in altında, finansal risk düşük)  \n- Serbest Nakit Akışı (FCF): 19.6  milyar TL (pozitif)  \n- Cari Oran: 1.03 (kısa vadeli likidite yeterli)  \n\nOWNER_EARNINGS_NOTU: Şirket, güçlü nakit üretimiyle 19.6  milyar TL serbest nakit akışı sağlıyor; bu, operasyonel karlılığın sürdürülebilir olduğunu gösteriyor.  \n\nGEREKÇE: ROE hedefin altında olduğu için özkaynak getirisi yetersiz ve uzun vadeli sermaye büyümesi sınırlı. Ekonomik hendek açısından BİM’in düşük maliyetli iş modeli avantajı olsa da, düşük ROE ve fiyatın yüksek olma ihtimali yatırım cazibesini azaltıyor.",
+          "Munger": "KARAR: AL  \nKALİTE_NOTU: A – ROIC 18.3% ve güçlü nakit akışı, düşük borç/özsermaye oranı ve basit, ölçeklenebilir perakende modeli işin kalitesini gösteriyor.  \nKALDIRAÇ_KONTROLÜ: ROE %11.3, düşük borç/özsermaye (%0.32) nedeniyle kaldıraçtan kaynaklanmıyor.  \nTERSİNE_DÜŞÜNME:  \n1. Türkiye’de yüksek enflasyon ve ekonomik durgunluk tüketici harcamalarını kırabilir, kâr marjlarını eritebilir.  \n2. Yerel para biriminin (TRY) değer kaybı ithal ürün maliyetlerini artırarak brüt karı düşürebilir.  \n3. A101, Şok ve online perakendecilerin fiyat savaşı ve dijitalleşme hamleleri pazar payını tehdit edebilir.  \nGEREKÇE: BİM’in yüksek ROIC ve sağlam serbest nakit akışı, düşük finansal riskle birleşince uzun vadeli sürdürülebilir bir iş modeli sunuyor. Ancak makroekonomik ve rekabet riskleri, yatırımcının dikkatle izlenmesi gereken dış faktörler.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -50.19, fiyat/NCAV = -8.15, cari oran = 1.03  \nGEREKÇE: NCAV/hisse negatif, fiyat/NCAV negatif, cari oran 1.03 (< 2)"
+        }
       }
     ],
     "last_report_date": "2025-12-31"
