@@ -1005,6 +1005,26 @@
           "Munger": "KARAR: AL  \nKALİTE_NOTU: A | ROIC %18.3 ile yüksek, düşük borç ve güçlü serbest nakit akışı sayesinde iş modeli dayanıklı.  \nKALDIRAÇ_KONTROLÜ: ROE %11.3, ROIC %18.3’ten düşük olduğu ve debt/equity %0.32 olduğu için kaldıraçtan kaynaklanmıyor.  \nTERSİNE_DÜŞÜNME:  \n1. Türkiye’nin yüksek enflasyon ve döviz kuru volatilitesi, maliyetleri artırıp kar marjlarını eritebilir.  \n2. Perakende sektöründe rekabetin artması (yeni girişimler, büyük zincirlerin genişlemesi) fiyat baskısına yol açabilir.  \n3. Regülasyon değişiklikleri (ör. fiyat kontrolü, vergi artışı) işletme maliyetlerini yükseltebilir.  \nGEREKÇE: BIMAS, düşük finansal risk ve yüksek sermaye getirisiyle kaliteli bir işletme olarak öne çıkıyor. Ancak makroekonomik ve sektörel riskler, yatırımcının dikkat etmesi gereken potansiyel kayıp kaynaklarıdır.",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -50.19, fiyat/NCAV = N/A, cari oran = 1.03  \nGEREKÇE: NCAV negatif ve cari oran 2’nin altında olduğu için güvenlik marjı yoktur."
         }
+      },
+      {
+        "date": "2026-12-29",
+        "metrics": {
+          "ticker": "BIMAS.IS",
+          "price": NaN,
+          "roe": 11.3,
+          "roic": 18.3,
+          "debt_equity": 0.32,
+          "current_ratio": 1.03,
+          "fcf": 19620346000.0,
+          "ncav_ps": -50.19,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: BEKLE  \n\nBİLANÇO_NOTU:  \n- ROE: %11.3  \n- Debt/Equity: 0.32  \n- Current Ratio: 1.03  \n- Serbest Nakit Akışı (FCF): 19.6 milyar TRY  \n\nOWNER_EARNINGS_NOTU: Şirket güçlü bir serbest nakit akışı üretiyor; yıllık 19.6 milyar TRY likidite, operasyonların sürdürülebilirliğini destekliyor.  \n\nGEREKÇE: ROE %15’in altında ve hedefin altında kalıyor, bu da özkaynak getirisi açısından beklentileri karşılamıyor. Borç yapısı ve nakit üretimi sağlam olsa da, uzun vadeli sahiplik için kârlılık seviyesinin yükselmesi gerekiyor.  \n\nİZLEME_NOTU: ROE’nin iki ardışık yıl %15’in üzerine çıkması ve fiyat/kazanç oranının makul (ör. <15) seviyelere inmesi durumunda “AL” kararına geçilir.",
+          "Munger": "KARAR: BEKLE  \nKALİTE_NOTU: B + yüksek ROIC ve düşük borç seviyesi olumlu, fakat ROE hedefin altında ve NCAV negatif olduğu için kalite puanı B.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, düşük borç seviyesinden dolayı düşük.  \nTERSİNE_DÜŞÜNME:  \n- Türk Lirası’nın değer kaybetmesiyle maliyet artışı ve kâr marjının erozyonu.  \n- Tüketici harcamalarında beklenmeyen düşüş, perakende satışların azalması.  \n- Negatif NCAV, bilanço varlıklarının gerçeği yansıtmaması ve potansiyel gizli borçlar.  \nGEREKÇE: ROIC %18.3 iş modelinin verimliliğini gösterirken, ROE %11.3 ve negatif NCAV riskli bir margin of safety sunmuyor. Düşük borç seviyesi kaldıraç tuzağını önlese de makro ekonomik belirsizlikler ve bilanço zayıflığı yatırım kararını ertelemeyi gerektiriyor.  \nİZLEME_NOTU: (BEKLE ise) ROE'nin %15 üzerine çıkması ve NCAV/Share pozitif bir seviyeye gelmesi.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = **-50.19**, fiyat/NCAV = **N/A**, cari oran = **1.03**  \nGEREKÇE: NCAV/hisse negatif (-50.19) ve cari oran 2’nin altında (1.03)."
+        }
       }
     ],
     "last_report_date": "2025-12-31"
@@ -1069,6 +1089,26 @@
           "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE = 10.1 % (hedef > 15 %’in altında)  \n- Borç/Özkaynak = 1.21 (hedef < 0.5’ten çok yüksek)  \n- Serbest Nakit Akışı (FCF) = 12.613 milyar USD (pozitif ancak banka kârıyla orantısız)  \n\nOWNER_EARNINGS_NOTU: FCF pozitif ve güçlü bir nakit üretimi gösterse de, banka kâr marjları ve owner earnings oranı düşük, bu da nakit kalitesinin sınırlı olduğunu gösteriyor.  \n\nGEREKÇE: ROE ve borç/özkaynak oranları istenen seviyelerin çok altında/üstünde; ekonomik hendek (marka, fiyatlama gücü) sınırlı ve mevcut fiyat, bu riskleri telafi etmiyor.",
           "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: B | Büyük bir finansal kurum, ancak ROE %10.1 seviyesinde ve ROIC verisi eksik, bu da kârlılık ve sermaye verimliliği konusunda belirsizlik yaratıyor.  \nKALDIRAÇ_KONTROLÜ: ROE büyük ölçüde kaldıraçtan geliyor, çünkü debt/equity oranı 1.21 ve bankacılıkta yüksek borç yapısı kârlılığı yapay olarak yükseltebilir.  \nTERSİNE_DÜŞÜNME:  \n1. Faiz oranlarındaki artış net faiz marjını daraltarak kârı eritebilir.  \n2. Kredi portföyündeki artan temerrütler ve kredi kayıpları FCF'yi azaltabilir.  \n3. Regülasyon sıkılaşması veya büyük ceza/uyarılar sermaye yeterliliğini zorlayabilir.  \nGEREKÇE: Bank of America’nın geniş ölçeği ve güçlü nakit akışı olumlu, fakat düşük ROE ve yüksek finansal kaldıraç riskli bir profil çiziyor. Bu koşullar, uzun vadeli sürdürülebilir kârlılık için yeterli görünmüyor.",
           "Graham": "**KARAR:** ALMAM  \n**BİLANÇO_NOTU:** NCAV/hisse: veri yok, fiyat/NCAV: veri yok, cari oran: veri yok  \n**GEREKÇE:** NCAV ve cari oran verileri eksik olduğu için %67 kuralı ve cari oran ≥ 2 koşulları değerlendirilemez.  \n**İZLEME_NOTU:** –   (ALMAM kararı verildiği için izleme notu yok)"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "metrics": {
+          "ticker": "BAC",
+          "price": 47.23,
+          "roe": 10.1,
+          "roic": null,
+          "debt_equity": 1.21,
+          "current_ratio": null,
+          "fcf": 12613000000.0,
+          "ncav_ps": null,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: %10.1 (15% > hedefin altında)  \n- Borç/Özkaynak: 1.21 (0.5 > hedefin üstünde)  \n- Serbest Nakit Akışı (FCF): 12.613 Milyar USD (pozitif)  \n- Fiyat/Kazanç oranı ve diğer değerleme metrikleri mevcut veri setinde bulunmuyor  \n\nOWNER_EARNINGS_NOTU: FCF pozitif ve güçlü, ancak düşük ROE ve yüksek borç/özkaynak oranı, özkaynak getirisi ve risk profili açısından yetersiz.  \n\nGEREKÇE: Bank of America’nın kârlılığı istenen seviyenin altında ve finansal kaldıraç çok yüksek, bu da uzun vadeli sahiplik için çekici bir ekonomik hendek oluşturmadığını gösteriyor. Bu koşullar, mevcut fiyat seviyesinde yatırım yapmayı desteklemiyor.",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: C | Bank of America, büyük bir finansal kurum olsa da iş modeli yüksek faiz oranı dalgalanmalarına ve regülasyon risklerine karşı duyarlıdır, uzun vadeli sürdürülebilir rekabet avantajı sınırlıdır.  \nKALDIRAÇ_KONTROLÜ: ROE, %10.1 seviyesinde olup büyük ölçüde 1.21 × borç/özsermaye oranından kaynaklanıyor; yani kaldıraç etkisi belirgin.  \nTERSİNE_DÜŞÜNME:  \n1. **Faiz oranı çöküşü** – Net faiz marjı düşer, kâr ve nakit akışı erozyona uğrar.  \n2. **Regülasyon sıkılaşması** – Sermaye gereksinimleri artar, kârlılık ve büyüme kısıtlanır.  \n3. **Kredi kalitesinde bozulma** – Ekonomik durgunluk kredi temerrütlerini artırır, zarar rezervleri yükselir.  \nGEREKÇE: ROIC verisi eksik ve mevcut ROE, borç yapısının bir yan ürünü olduğu için gerçek işletme verimliliğini yansıtmaz. Bu koşullarda, yüksek kalite ve düşük kaldıraçlı bir yatırım arayan bir portföy için uygun değildir.  \nİZLEME_NOTU: (BEKLE ise) ROE’nin %12’nin üzerine çıkması ve debt‑to‑equity oranının 1.0’ın altına düşmesi, ayrıca net faiz marjının %3’ün üzerine çıkması durumunda yeniden değerlendirme.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = N/A, fiyat/NCAV = N/A, cari oran = N/A  \nGEREKÇE: Gerekli bilanço verileri (cari varlıklar, toplam yükümlülükler, imtiyazlı hisse ve hisse sayısı) eksik olduğu için NCAV ve güvenlik marjı hesaplanamıyor."
         }
       }
     ],
