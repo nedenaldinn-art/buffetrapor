@@ -1085,6 +1085,26 @@
           "Munger": "KARAR: AL  \nKALİTE_NOTU: B | İş modeli yüksek nakit akışı ve %18.3 ROIC ile güçlü, fakat negatif NCAV ve dar cari oran bir miktar risk taşıyor.  \nKALDIRAÇ_KONTROLÜ: ROE %11.3, düşük borç/özsermaye (%0.32) nedeniyle kaldıraçtan kaynaklanmıyor.  \nTERSİNE_DÜŞÜNME:  \n1. Türkiye’de yüksek enflasyon ve TL’nin değer kaybı, maliyetleri artırıp kar marjlarını eritebilir.  \n2. Artan rekabet (diğer indirim marketleri ve e‑ticaret) pazar payını ve fiyat gücünü azaltabilir.  \n3. Regülasyon, vergi artışı veya asgari ücret yükselişi gibi politika değişiklikleri operasyonel maliyetleri yükseltebilir.  \nGEREKÇE: ROIC %18.3 seviyesinde, sermaye tahsisi verimli ve borç seviyesi düşük, bu da işin temel kalitesini gösteriyor. Ancak makroekonomik ve sektörel riskler, uzun vadeli getiriyi tehdit edebilecek dış faktörlerdir.  \nİZLEME_NOTU: N/A",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -50.19, fiyat/NCAV = -8.03, cari oran = 1.03  \nGEREKÇE: NCAV per hisse negatif (-50.19) ve cari oran 1.03 (< 2) olduğundan güvenlik marjı yoktur."
         }
+      },
+      {
+        "date": "2026-12-29",
+        "metrics": {
+          "ticker": "BIMAS.IS",
+          "price": 404.75,
+          "roe": 11.3,
+          "roic": 18.3,
+          "debt_equity": 0.32,
+          "current_ratio": 1.03,
+          "fcf": 19620346000.0,
+          "ncav_ps": -50.19,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: BEKLE  \nBİLANÇO_NOTU:  \n- ROE: %11.3 (15 % eşik altında)  \n- Debt/Equity: 0.32 (< 0.5)  \n- Serbest Nakit Akışı (FCF): 19,620,346,000 TL (pozitif)  \n- Current Ratio: 1.03 (likidite yeterli)  \n\nOWNER_EARNINGS_NOTU: Şirket güçlü serbest nakit akışı üretiyor; yıllık 19,6 milyar TL FCF, owner earnings’i olumlu yönde destekliyor.  \n\nGEREKÇE: ROE hedefin altında ve istikrarlı bir yükseliş göstermiyor, bu yüzden kârlılık riski mevcut. Diğer finansal göstergeler sağlam olsa da, sürdürülebilir yüksek getiriler için ROE’nin yükselmesi gerekiyor.  \n\nİZLEME_NOTU: ROE %15’in üzerine çıkarsa ve hisse fiyatı 350 TL’nin altına düşerse AL kararına geçilebilir.",
+          "Munger": "KARAR: AL  \nKALİTE_NOTU: A | ROIC 18.3% ve düşük borç/özsermaye oranı, iş modelinin 10 yıl sonra da güçlü kalma ihtimali yüksek.  \nKALDIRAÇ_KONTROLÜ: ROE %11.3, düşük borç/özsermaye (%0.32) nedeniyle kaldıraçtan kaynaklanmıyor.  \nTERSİNE_DÜŞÜNME:  \n1. Türk Lirası’nın değer kaybetmesi, döviz cinsinden tedarik maliyetlerini artırarak marjları eritebilir.  \n2. Hızlı mağaza açma stratejisi, operasyonel verimsizlik ve sermaye tahsisinde hatalara yol açabilir.  \n3. Türkiye’deki regülasyon, vergi veya asgari ücret artışları maliyetleri yükselterek kârlılığı düşürebilir.  \nGEREKÇE: Şirket, yüksek ROIC ve güçlü serbest nakit akışıyla kalite odaklı bir işletme sergiliyor. Kaldıraç düşük olduğu için finansal risk sınırlı, ancak makroekonomik ve regülasyon riskleri izlenmeli.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: -50.19, -8.06, 1.03  \nGEREKÇE: NCAV=-50.19, CurrentRatio=1.03"
+        }
       }
     ],
     "last_report_date": "2025-12-31"
@@ -1229,6 +1249,26 @@
           "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: %10.1 (15% > hedefin altında)  \n- Borç/Özsermaye: 1.21 (0.5 < hedefin üzerinde)  \n- Serbest Nakit Akışı (FCF): 12.613 Milyar USD (pozitif)  \n- Hisse Fiyatı: 47.23 USD  \n\nOWNER_EARNINGS_NOTU: Pozitif serbest nakit akışı mevcut, ancak yüksek borç seviyesi özkaynak getirilerini erozyona uğratıyor.  \n\nGEREKÇE: ROE hedefin altında ve borç/özkaynak oranı çok yüksek, bu da finansal riskleri artırıyor. Ekonomik hendek sınırlı; bankacılık sektöründe rekabet ve düzenleyici baskı yüksek.  \n\nİZLEME_NOTU: N/A",
           "Munger": "KARAR: BEKLE  \nKALİTE_NOTU: B | Bank of America büyük ve çeşitlendirilmiş bir iş modeline sahip, fakat ROE 10 % gibi ortalama bir seviyede ve sürdürülebilir rekabet avantajı sınırlı.  \nKALDIRAÇ_KONTROLÜ: ROE büyük ölçüde kaldıraçtan geliyor, çünkü banka sektörü yüksek borç/özsermaye oranlarıyla kârı artırıyor.  \nTERSİNE_DÜŞÜNME:  \n1) Kredi portföyünde beklenmedik artış gösteren temerrütler net faiz gelirini erozyona uğratabilir.  \n2) Regülatörlerin sermaye gereksinimlerini sıkılaştırması, maliyetleri yükselterek kârlılığı düşürebilir.  \n3) Ekonomik durgunluk net faiz marjını daraltarak ve kredi talebini azaltarak gelirleri kısıtlayabilir.  \nGEREKÇE: Bankanın mevcut ROE seviyesi, yüksek kaldıraçla desteklenmiş olup, kaliteyi tek başına yükseltmiyor. Ayrıca, bankacılık sektörünün makroekonomik ve düzenleyici risklere karşı hassasiyeti, potansiyel kayıpları artırıyor.  \nİZLEME_NOTU: ROE'nin 15 % üzerine çıkması ve/veya debt‑to‑equity oranının 1.0’ın altına düşmesi beklenene kadar bekle.",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse: N/A, fiyat/NCAV: N/A, cari oran: N/A  \nGEREKÇE: Gerekli bilanço verileri (cari varlıklar, toplam yükümlülükler, imtiyazlı hisse ve hisse sayısı) sağlanmadığı için NCAV ve güvenlik marjı hesaplanamıyor."
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "metrics": {
+          "ticker": "BAC",
+          "price": 47.23,
+          "roe": 10.1,
+          "roic": null,
+          "debt_equity": 1.21,
+          "current_ratio": null,
+          "fcf": 12613000000.0,
+          "ncav_ps": null,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: %10.1 (15% hedefin altında)  \n- Borç/Özsermaye: 1.21 (0.5 eşik aşılmış)  \n- Serbest Nakit Akışı (FCF): $12.613 milyar (pozitif)  \n- Hisse Fiyatı: $47.23  \n\nOWNER_EARNINGS_NOTU: FCF pozitif ve büyük bir tutar üretse de, düşük ROE ve yüksek borç seviyesi owner earnings’in sürdürülebilirliğini sorgulatıyor.  \n\nGEREKÇE: Bank of America, güçlü bir nakit üretimi gösterse de, kârlılık ve finansal kaldıraç açısından Buffett’ın uzun vadeli sahiplik kriterlerini karşılamıyor. Ekonomik hendek açısından da rekabetçi bankacılık sektörü, net fiyatlama gücü ve düşük maliyet avantajı bakımından sınırlı.",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: C | Bank of America’nın iş modeli yüksek rekabet, düzenleyici risk ve sınırlı büyüme potansiyeli taşıyor.  \nKALDIRAÇ_KONTROLÜ: ROE, kısmen 1.21 borç/özsermaye oranından kaynaklanan kaldıraç etkisiyle yükseliyor.  \nTERSİNE_DÜŞÜNME:  \n- Kredi temerrütlerinin artması ve portföy kalitesinin bozulması.  \n- Faiz oranı dalgalanmalarının net faiz marjını sıkıştırması.  \n- Düzenleyici ceza ya da sermaye gereksinimlerinin yükselmesi.  \nGEREKÇE: ROE %10.1, hedef %15’in çok altında ve ROIC verisi eksik, bu da işin sürdürülebilir karlılığını sorgulatıyor. Yüksek borç/özsermaye oranı, kârın bir kısmının kaldıraçtan geldiğini gösteriyor, bu da riskli bir durum.  \nİZLEME_NOTU:",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = N/A, fiyat/NCAV = N/A, cari oran = N/A  \nGEREKÇE: Gerekli bilanço verileri (cari varlıklar, toplam yükümlülükler, tercihli hisse ve hisse adedi) eksik olduğundan NCAV hesaplanamıyor.  \nİZLEME_NOTU:"
         }
       }
     ],
