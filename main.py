@@ -53,12 +53,14 @@ def get_price(t):
     try:
         hist = t.history(period="5d")
         if not hist.empty:
-            return float(hist["Close"].iloc[-1])
+            closes = hist["Close"].dropna()
+            if not closes.empty:
+                return float(closes.iloc[-1])
     except Exception:
         pass
     try:
         p = t.fast_info.get("last_price")
-        if p:
+        if p and p == p:  # NaN kontrolü
             return float(p)
     except Exception:
         pass
