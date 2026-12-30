@@ -251,7 +251,7 @@ def build_report(ticker, m, decisions):
         lines.append(f"\n🧠 {name}:\n{decisions[name]}")
     return "\n".join(lines)
 
-def send_telegram(text, parse_mode="Markdown"):
+def send_telegram(text):
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
     chunks, current = [], ""
     for line in text.splitlines(keepends=True):
@@ -264,10 +264,9 @@ def send_telegram(text, parse_mode="Markdown"):
         chunks.append(current)
 
     for chunk in chunks:
-        r = requests.post(url, data={
+        requests.post(url, data={
             "chat_id": TELEGRAM_CHAT_ID,
             "text": chunk,
-            "parse_mode": parse_mode,
         }, timeout=30)
         print("Telegram yanıtı:", r.status_code, r.text)
         if r.status_code != 200 and parse_mode:
