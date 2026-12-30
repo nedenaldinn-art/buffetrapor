@@ -1633,5 +1633,30 @@
       }
     ],
     "last_report_date": "2025-12-31"
+  },
+  "BRISA.IS": {
+    "history": [
+      {
+        "date": "2026-12-30",
+        "metrics": {
+          "ticker": "BRISA.IS",
+          "price": NaN,
+          "roe": -4.6,
+          "roic": 17.9,
+          "debt_equity": 0.67,
+          "current_ratio": 1.05,
+          "fcf": 4715543000.0,
+          "ncav_ps": -10.53,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: -%4.6 (negatif)  \n- Borç/Özkaynak: 0.67 (0.5'in üzerinde)  \n- Cari Oran: 1.05 (düşük likidite)  \n- Serbest Nakit Akışı: 4.72 Milyar TL (pozitif)  \nOWNER_EARNINGS_NOTU: FCF pozitif ve güçlü, ancak düşük/negatif ROE nedeniyle özkaynak getirisi yetersiz.  \nGEREKÇE: Yüksek borç seviyesi ve negatif ROE, sermaye verimliliğinin zayıf olduğunu gösteriyor. Ekonomik hendek kanıtı sınırlı ve mevcut fiyat/performans dengesi çekici değil.  \nİZLEME_NOTU:",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: B + şirketin ROIC'i yüksek olsa da negatif ROE ve zayıf likidite, iş kalitesini düşürüyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, işletme zararı nedeniyle negatif.  \nTERSİNE_DÜŞÜNME:  \n- Otomotiv talebindeki uzun vadeli düşüş ve şirketin rekabet avantajının erozyonu.  \n- Yüksek faiz maliyetleri ve borç servisinin kârlılığı boğması.  \n- Net cari varlıkların negatif olması, bilanço zayıflığı ve olası likidite krizi.  \nGEREKÇE: Negatif ROE, düşük cari oran ve negatif NCAV, şirketin temel finansal sağlığının zayıf olduğunu gösteriyor. Yüksek ROIC tek başına sürdürülebilir bir rekabet avantajı kanıtlamaz.  \nİZLEME_NOTU: N/A",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -10.53, fiyat/NCAV = NaN, cari oran = 1.05  \nGEREKÇE: NCAV negatif olduğu için güvenlik marjı yoktur."
+        }
+      }
+    ],
+    "last_report_date": "2025-12-31"
   }
 }
