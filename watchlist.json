@@ -1715,6 +1715,26 @@
           "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: C | Şirketin ROIC’i yüksek olsa da negatif ROE ve negatif NCAV, sürdürülebilir kârlılık ve sermaye koruması konusunda ciddi eksiklikler gösteriyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil; negatif ROE, işletmenin özkaynak üzerinden kâr üretemediğini ve muhtemelen özkaynak değerinin negatif olduğunu gösterir.  \nTERSİNE_DÜŞÜNME:  \n1. Devam eden net zararlar özkaynak erozyonuna ve potansiyel iflasa yol açabilir.  \n2. Borç/özsermaye oranı artarsa, nakit akışı yetersizliği nedeniyle kredi koşulları ihlali riski yükselir.  \n3. Otomotiv yan sanayi sektöründeki teknolojik dönüşüm (EV, hafif malzemeler) şirketin mevcut iş modelini köreltebilir.  \nGEREKÇE: Yüksek ROIC tek başına kaliteyi kanıtlamaz; şirketin özkaynak üzerinden negatif getiri sağlaması, sermaye tahsisi rasyonelliğinin zayıf olduğunu gösterir. Ayrıca, borç seviyesinin artması ve sektörel riskler, uzun vadeli dayanıklılığı tehdit eder.  \nİZLEME_NOTU: N/A",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -10.53, fiyat/NCAV = NaN, cari oran = 1.05  \nGEREKÇE: NCAV negatif (-10.53) olduğu için güvenlik marjı yok, cari oran 1.05 < 2."
         }
+      },
+      {
+        "date": "2026-12-30",
+        "metrics": {
+          "ticker": "BRISA.IS",
+          "price": NaN,
+          "roe": -4.6,
+          "roic": 17.9,
+          "debt_equity": 0.67,
+          "current_ratio": 1.05,
+          "fcf": 4715543000.0,
+          "ncav_ps": -10.53,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU: • ROE: -%4.6 (negatif)  \n• Debt/Equity: 0.67 (hedefin %0.5 altında değil)  \n• Current Ratio: 1.05 (düşük likidite)  \n• ROIC: %17.9 (yüksek ama ROE ile tutarsız)  \nOWNER_EARNINGS_NOTU: FCF 4.7 milyar TL pozitif, ancak negatif ROE ve yüksek borç seviyesi sürdürülebilir kâr üretimini sorgulatıyor.  \nGEREKÇE: ROE hedefin altında ve borç/özkaynak oranı yüksek; ekonomik hendek ve owner earnings desteği yetersiz.",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: C | ROIC yüksek olsa da negatif ROE ve negatif defter değeri, işin temel kârlılığının zayıf olduğunu gösteriyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraçtan değil, işletmenin zarar etmesinden kaynaklı negatif bir değer.  \nTERSİNE_DÜŞÜNME:  \n1. Otomotiv sektöründeki EV dönüşümü, geleneksel yedek parça talebini azaltabilir.  \n2. Borç seviyesinin artması, kâr marjları düşerse faiz yükümlülüklerini karşılamada zorlanmaya yol açabilir.  \n3. Negatif net cari varlık (NCAV) değeri, bilanço kalitesinin düşük olduğunu ve varlıkların gerçek değerinin aşırı derecede şişmiş olabileceğini işaret eder.  \nGEREKÇE: İşin temel kârlılığı (ROE) negatif ve bilanço sağlığı (NCAV) zayıf, bu da uzun vadeli sürdürülebilirlik riskini artırıyor. Yüksek ROIC tek başına kaliteyi temin etmez; yönetim ve sermaye tahsisi eksikliği yatırım riskini yükseltiyor.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -10.53, fiyat/NCAV = NaN, cari oran = 1.05  \nGEREKÇE: NCAV/hisse -10.53 (negatif) ve cari oran 1.05 (< 2) olduğu için güvenlik marjı yok.  \nİZLEME_NOTU:"
+        }
       }
     ],
     "last_report_date": "2025-12-31"
