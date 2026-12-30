@@ -1655,6 +1655,26 @@
           "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: B + şirketin ROIC'i yüksek olsa da negatif ROE ve zayıf likidite, iş kalitesini düşürüyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, işletme zararı nedeniyle negatif.  \nTERSİNE_DÜŞÜNME:  \n- Otomotiv talebindeki uzun vadeli düşüş ve şirketin rekabet avantajının erozyonu.  \n- Yüksek faiz maliyetleri ve borç servisinin kârlılığı boğması.  \n- Net cari varlıkların negatif olması, bilanço zayıflığı ve olası likidite krizi.  \nGEREKÇE: Negatif ROE, düşük cari oran ve negatif NCAV, şirketin temel finansal sağlığının zayıf olduğunu gösteriyor. Yüksek ROIC tek başına sürdürülebilir bir rekabet avantajı kanıtlamaz.  \nİZLEME_NOTU: N/A",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -10.53, fiyat/NCAV = NaN, cari oran = 1.05  \nGEREKÇE: NCAV negatif olduğu için güvenlik marjı yoktur."
         }
+      },
+      {
+        "date": "2026-12-30",
+        "metrics": {
+          "ticker": "BRISA.IS",
+          "price": NaN,
+          "roe": -4.6,
+          "roic": 17.9,
+          "debt_equity": 0.67,
+          "current_ratio": 1.05,
+          "fcf": 4715543000.0,
+          "ncav_ps": -10.53,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU: • ROE = -%4.6 (15% üzeri değil)  \n• Borç/Özsermaye = 0.67 (0.5’in üstünde)  \n• Cari Oran = 1.05 (düşük likidite)  \n• Serbest Nakit Akışı = 4.715  milyar TL (pozitif)  \nOWNER_EARNINGS_NOTU: FCF pozitif ve güçlü, ancak negatif ROE şirketin özkaynak getirisi ve kâr kalitesi konusunda endişe yaratıyor.  \nGEREKÇE: ROE’nun negatif olması ve borç/özkaynak oranının yüksekliği, uzun vadeli sahiplik için gerekli kâr ve finansal dayanıklılığı göstermiyor. Ekonomik hendek ve sürdürülebilir rekabet avantajı kanıtı da eksik.  \nİZLEME_NOTU: -",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: C + ROIC yüksek olsa da ROE negatif ve likidite daralması iş kalitesini zayıflatıyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, işletme karlılığının yetersizliğinden kaynaklanıyor.  \nTERSİNE_DÜŞÜNME:  \n- Net zararların devam etmesi ve özkaynakların erozyonu.  \n- Otomotiv talebindeki uzun vadeli düşüş ve ekonomik durgunluk.  \n- Döviz kuru dalgalanmalarıyla borç servis maliyetlerinin artması.  \nGEREKÇE: Yüksek ROIC tek başına iş kalitesini garanti etmez; negatif ROE ve düşük cari oran risk sinyalleri oluşturur. Kaldıraç makul olsa da sürdürülebilir karlılık eksikliği yatırımın temelini zayıflatıyor.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -10.53, fiyat/NCAV = NaN, cari oran = 1.05  \nGEREKÇE: NCAV -10.53, cari oran 1.05"
+        }
       }
     ],
     "last_report_date": "2025-12-31"
