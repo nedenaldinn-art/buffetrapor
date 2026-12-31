@@ -1760,6 +1760,26 @@
           "Munger": "KARAR: BEKLE  \nKALİTE_NOTU: B | İşin ROIC çok yüksek, ancak negatif NCAV/​pay ve dar cari oran bilanço kalitesinde soru işaretleri bırakıyor.  \nKALDIRAÇ_KONTROLÜ: ROE, borç/​özsermaye oranı %69 olduğu için kısmen kaldıraçtan geliyor, ama büyük ölçüde operasyonel verimliliğe dayanıyor.  \nTERSİNE_DÜŞÜNME:  \n1. Net cari varlıkların negatif olması, likidite sıkıntısı ve beklenmedik borç yükümlülükleri riskini artırır.  \n2. Cari oran 1.15, kısa vadeli yükümlülükleri karşılamada dar bir tampon bırakıyor; ekonomik daralma ya da faiz artışı bu tamponu aşabilir.  \n3. Fiyat‑kâr‑NCAV oranı belirsiz (null) ve NCAV/​pay negatif olduğu için değerleme aşırı iyimser olabilir; piyasa fiyatı gerçek varlık değerinin çok üstünde kalabilir.  \nGEREKÇE: ROIC %33 gibi olağanüstü bir seviyede ve serbest nakit akışı güçlü, bu da iş modelinin uzun vadeli rekabet avantajına işaret ediyor. Ancak bilanço zayıflığı (negatif NCAV, düşük cari oran) potansiyel bir kaldıraç tuzağı oluşturuyor ve yatırım riskini artırıyor.  \nİZLEME_NOTU: (BEKLE ise) NCAV/​pay’ın pozitif (+) olması ve cari oranın en az 1.30’a yükselmesi beklenene kadar izlenmeli.",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -10.91, fiyat/NCAV = -7.19, cari oran = 1.15  \nGEREKÇE: NCAV -10.91, fiyat/NCAV -7.19, cari oran 1.15  \nİZLEME_NOTU:"
         }
+      },
+      {
+        "date": "2026-12-31",
+        "metrics": {
+          "ticker": "CCOLA.IS",
+          "price": 78.65,
+          "roe": 18.6,
+          "roic": 33.2,
+          "debt_equity": 0.69,
+          "current_ratio": 1.15,
+          "fcf": 13505187000.0,
+          "ncav_ps": -10.91,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: BEKLE  \n\nBİLANÇO_NOTU:  \n- ROE: %18.6 (15% üzeri, güçlü)  \n- Debt/Equity: 0.69 (0.5’in üzerinde, yüksek kaldıraç)  \n- Current Ratio: 1.15 (1’in üzerinde, likidite sınırlı)  \n- Serbest Nakit Akışı (FCF): 13,505,187,000 TL (pozitif ve yüksek)  \n\nOWNER_EARNINGS_NOTU: Şirket, 13.5 milyar TL tutarında güçlü serbest nakit akışı üreterek owner earnings’i destekliyor; bu da sürdürülebilir nakit üretim kapasitesine işaret ediyor.  \n\nGEREKÇE: Yüksek ROE ve ROIC ekonomik bir hendek ve fiyatlama gücüne işaret ederken, %0.69’luk borç/özkaynak oranı risk unsuru oluşturuyor ve fiyatın aşırı yüksek olma ihtimali var. Bu nedenle yatırım kararını erteleyip kritik finansal eşiklerin iyileşmesini beklemek daha temkinli bir yaklaşım olur.  \n\nİZLEME_NOTU: (BEKLE) Debt/Equity oranı 0.50’nin altına düşerse **AL**; ya da hisse fiyatı 60 TL’nin altına gerilerse **AL**.",
+          "Munger": "KARAR: BEKLE  \nKALİTE_NOTU: B | ROIC çok yüksek, fakat negatif NCAV ve düşük cari oran bilanço kalitesinde soru işaretleri yaratıyor.  \nKALDIRAÇ_KONTROLÜ: ROE büyük ölçüde kaldıraçtan kaynaklanmıyor; debt‑equity oranı 0.69 olduğu için borç, getiriyi sınırlı ölçüde destekliyor.  \nTERSİNE_DÜŞÜNME:  \n1. Çalışma sermayesi sıkıntısı (cari oran 1.15) nedeniyle nakit akışının bozulması ve likidite krizi.  \n2. Negatif NCAV, varlıkların değerinin altında borçlanma ve olası varlık değer düşüşleriyle büyük bir bilanço çöküşü riski.  \n3. Sektörel/ekonomik daralma geldiğinde yüksek ROIC sürdürülemez, kaldıraç (0.69) kayıpları hızlandırır.  \nGEREKÇE: İş modeli şu an yüksek sermaye getirisi sağlasa da, bilanço zayıflığı uzun vadeli dayanıklılığını tehdit ediyor. Bu yüzden yatırım kararını erteleyip risk sinyallerini izlemek daha akıllıca.  \nİZLEME_NOTU: (BEKLE ise) ROIC 20% altına düşerse, cari oran 1.0’un altına inerse veya NCAV/Pay -5’in altına yükselirse (yani varlıkların değeri daha da azalırsa) pozisyonu yeniden değerlendirin.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -10.91, fiyat/NCAV = -7.21, cari oran = 1.15  \nGEREKÇE: NCAV per hisse negatif ve cari oran 1.15 (< 2) → güvenlik marjı yok."
+        }
       }
     ],
     "last_report_date": "2025-12-31"
@@ -1784,6 +1804,26 @@
           "Buffett": "KARAR: AL  \nBİLANÇO_NOTU: • ROE = %26.5 (15 % > eşik)  \n• Debt/Equity = 0.42 (0.5 < eşik)  \n• Current Ratio = 1.43 (likidite sağlıklı)  \n• FCF = $11.62 bilyon (pozitif ve büyük)  \nOWNER_EARNINGS_NOTU: Şirket, yıllık ≈ $11.6 bn serbest nakit akışı üreterek owner earnings’i güçlü bir şekilde destekliyor.  \nGEREKÇE: Yüksek ve sürdürülebilir ROE, düşük borç seviyesi ve güçlü ekonomik hendek (marka, ölçek ve fiyatlandırma gücü) uzun vadeli değer yaratma potansiyelini gösteriyor. FCF’nin büyüklüğü ve istikrarlı nakit üretimi, hisse fiyatının bir miktar yüksek olmasına rağmen yatırımın temelini güçlendiriyor.",
           "Munger": "KARAR: AL  \nKALİTE_NOTU: A | Accenture yüksek ROIC ve ROE, güçlü nakit akışı ve sürdürülebilir iş modeliyle üstün kalite sergiliyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil; düşük borç/özsermaye oranı (0.42) ve yüksek ROIC gösteriyor.  \nTERSİNE_DÜŞÜNME:  \n- Küresel ekonomik durgunluk nedeniyle kurumsal BT ve danışmanlık harcamalarının kesintiye uğraması.  \n- Yapay zeka ve otomasyonun hızla yayılmasıyla geleneksel danışmanlık hizmetlerine talebin azalması.  \n- Veri gizliliği ve regülasyonların sıkılaşmasıyla uyum maliyetlerinin artması.  \nGEREKÇE: Accenture, yüksek sermaye getirileri ve sağlam bilanço yapısıyla uzun vadeli rekabet avantajına sahip. Ancak, makroekonomik şoklar, teknolojik değişim ve düzenleyici riskler potansiyel kayıp nedenleri olarak izlenmelidir.",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: -14.29, -16.18, 1.43  \nGEREKÇE: NCAV negatif ve cari oran 2’nin altında, fiyat/NCAV oranı 0.67’den yüksek."
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "metrics": {
+          "ticker": "ACN",
+          "price": 231.25,
+          "roe": 26.5,
+          "roic": 36.3,
+          "debt_equity": 0.42,
+          "current_ratio": 1.43,
+          "fcf": 11620598000.0,
+          "ncav_ps": -14.29,
+          "price_to_ncav": null,
+          "report_date": "2026-08-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: AL  \nBİLANÇO_NOTU:  \n- ROE: %26.5 (15 % + eşik üzerinde)  \n- Borç/Özkaynak: 0.42 (0.5 % altı)  \n- Cari Oran: 1.43 (likidite yeterli)  \n- Serbest Nakit Akışı: $11.6 milyar (pozitif)  \n\nOWNER_EARNINGS_NOTU: FCF, şirketin net kârını rahatça aşarak güçlü owner earnings üretimini destekliyor; bu da sürdürülebilir temettü ve yeniden yatırım kapasitesi sağlıyor.  \n\nGEREKÇE: Accenture, yüksek ROE ve düşük finansal kaldıraçla istikrarlı bir kârlılık gösteriyor ve marka, ölçek ve uzmanlık avantajlarıyla sağlam bir ekonomik hendek oluşturuyor. Fiyat bir miktar primli olsa da, güçlü nakit üretimi ve uzun vadeli büyüme potansiyeli bu primi haklı çıkarıyor.  \n\nİZLEME_NOTU: (BEKLE değil)",
+          "Munger": "KARAR: AL  \nKALİTE_NOTU: A | Accenture, yüksek ROIC ve güçlü nakit akışıyla sürdürülebilir rekabet avantajına sahip, yönetimi istikrarlı ve ölçeklenebilir bir iş modeli sunuyor.  \nKALDIRAÇ_KONTROLÜ: ROE, düşük borç/özsermaye oranı ve yüksek ROIC sayesinde kaldıraçtan ziyade işletme verimliliğinden kaynaklanıyor.  \nTERSİNE_DÜŞÜNME:  \n1. Küresel ekonomik yavaşlama ve şirket harcamalarında IT/ danışmanlık bütçelerinin kesilmesi.  \n2. Yapay zeka ve otomasyon tabanlı yeni rakiplerin düşük maliyetli hizmet sunarak marjları erozyona uğratması.  \n3. Büyük ölçekli birleşme ve satın almaların entegrasyon riskleriyle beklenen sinerjilerin gerçekleşmemesi.  \nGEREKÇE: Accenture’un ROIC %36.3 gibi olağanüstü bir seviyede olması, sermaye tahsisinin son derece rasyonel olduğunu gösterir. Düşük borç/özsermaye oranı ve sağlam likidite, finansal riskleri sınırlayarak uzun vadeli büyüme potansiyelini destekler.  \nİZLEME_NOTU:",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -14.29, fiyat/NCAV = -16.18, cari oran = 1.43  \nGEREKÇE: NCAV negatif, fiyat/NCAV negatif, cari oran 1.43 < 2"
         }
       }
     ],
