@@ -264,17 +264,18 @@ def send_telegram(text):
         chunks.append(current)
 
     for chunk in chunks:
-        requests.post(url, data={
-            "chat_id": TELEGRAM_CHAT_ID,
-            "text": chunk,
-        }, timeout=30)
-        print("Telegram yanıtı:", r.status_code, r.text)
-        if r.status_code != 200 and parse_mode:
-            r2 = requests.post(url, data={
-                "chat_id": TELEGRAM_CHAT_ID,
-                "text": chunk,
-            }, timeout=30)
-            print("Telegram yedek yanıtı:", r2.status_code, r2.text)
+        for attempt in range(3):
+            try:
+                r = requests.post(url, data={
+                    "chat_id": TELEGRAM_CHAT_ID,
+                    "text": chunk,
+                }, timeout=30)
+                if r.status_code == 200:
+                    break
+                print(f"Telegram yanıtı: {r.status_code} {r.text}")
+            except requests.exceptions.RequestException as e:
+                print(f"Telegram bağlantı hatası (deneme {attempt+1}/3): {e}")
+            time.sleep(3)
 
 # ============ ANA AKIŞ ============
 def main():
