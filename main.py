@@ -60,7 +60,7 @@ def get_price(t):
         pass
     try:
         p = t.fast_info.get("last_price")
-        if p and p == p:  # NaN kontrolü
+        if p and p == p:
             return float(p)
     except Exception:
         pass
@@ -97,8 +97,16 @@ def get_metrics(ticker):
         c = inc.columns[0]
         report_date = c.strftime("%Y-%m-%d") if hasattr(c, "strftime") else str(c)[:10]
 
+    # Şirket adı
+    try:
+        info = t.info or {}
+        name = info.get("longName") or info.get("shortName") or ticker
+    except Exception:
+        name = ticker
+
     return {
         "ticker": ticker,
+        "name": name,
         "price": round(price, 2) if price else None,
         "roe": roe, "roic": roic, "debt_equity": de,
         "current_ratio": curr, "fcf": fcf,
@@ -152,16 +160,23 @@ GOREVLER = {
 }
 
 def ask_agent(name, metrics):
-    r = client.chat.completions.create(
-        model=MODEL,
-        messages=[
-            {"role": "system", "content": PROMPTS[name]},
-            {"role": "user", "content": GOREVLER[name] + "\n\nMetrikler:\n" + json.dumps(metrics, ensure_ascii=False)},
-        ],
-        temperature=0.4 if name == "Munger" else 0.3,
-    )
-    time.sleep(1.5)
-    return r.choices[0].message.content.strip()
+    last_err = None
+    for attempt in range(3):
+        try:
+            r = client.chat.completions.create(
+                model=MODEL,
+                messages=[
+                    {"role": "system", "content": PROMPTS[name]},
+                    {"role": "user", "content": GOREVLER[name] + "\n\nMetrikler:\n" + json.dumps(metrics, ensure_ascii=False)},
+                ],
+                temperature=0.4 if name == "Munger" else 0.3,
+            )
+            time.sleep(1.5)
+            return r.choices[0].message.content.strip()
+        except Exception as e:
+            last_err = e
+            time.sleep(5)
+    raise last_err
 
 def extract_decision(text):
     for line in text.splitlines():
@@ -241,8 +256,9 @@ def update_watchlist(ticker, metrics, decisions):
 
 # ============ RAPOR + TELEGRAM ============
 def build_report(ticker, m, decisions):
+    price_txt = m['price'] if m['price'] is not None else "N/A"
     lines = [
-        f"📊 {ticker} — fiyat {m['price']}",
+        f"📊 {ticker} ({m.get('name', ticker)}) — fiyat {price_txt}",
         f"ROE: {m['roe']}% | ROIC: {m['roic']}% | Borç/Özk: {m['debt_equity']}",
         f"Cari Oran: {m['current_ratio']} | FCF: {m['fcf']}",
         f"NCAV/hisse: {m['ncav_ps']} | Fiyat/NCAV: {m['price_to_ncav']}",
@@ -288,7 +304,12 @@ def main():
     for t in [bist, us]:
         try:
             m = get_metrics(t)
-            decisions = {name: ask_agent(name, m) for name in ["Buffett", "Munger", "Graham"]}
+            decisions = {}
+            for name in ["Buffett", "Munger", "Graham"]:
+                try:
+                    decisions[name] = ask_agent(name, m)
+                except Exception as e:
+                    decisions[name] = f"⚠️ {name} ajanı yanıt veremedi: {e}"
             parts.append(build_report(t, m, decisions))
 
             report_changed, delta_text = update_watchlist(t, m, decisions)
