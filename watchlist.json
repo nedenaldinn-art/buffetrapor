@@ -485,6 +485,26 @@
           "Munger": "KARAR: AL  \nKALİTE_NOTU: A | Microsoft’un yüksek ROIC (35.3 %) ve düşük borç/özsermaye oranı (0.13) iş modelinin sürdürülebilir rekabet avantajını ve güçlü nakit akışını gösterir.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, yüksek kârlılıktan ve sermaye verimliliğinden geliyor.  \nTERSİNE_DÜŞÜNME:  \n- Antitröst ve regülasyon baskılarıyla bulut ve yazılım pazarında zorlayıcı yasal kısıtlamalar.  \n- Bulut bilişim ve yapay zeka alanında rekabetin artmasıyla pazar payı kaybı.  \n- Küresel ekonomik durgunluk ve kur dalgalanmalarının kurumsal harcamaları azaltması.  \nGEREKÇE: Microsoft, güçlü bir marka, çeşitlendirilmiş gelir akışı ve yüksek serbest nakit akışı (≈66 M $) sunuyor. Bu faktörler, mevcut yüksek kârlılık ve düşük finansal riskle birleşerek uzun vadeli değer yaratma potansiyelini destekliyor.  \nİZLEME_NOTU: N/A",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -14.58, fiyat/NCAV = -32.02, cari oran = 1.23  \nGEREKÇE: NCAV negatif olduğu için güvenlik marjı yok, cari oran 2’nin altında."
         }
+      },
+      {
+        "date": "2027-01-01",
+        "metrics": {
+          "ticker": "MSFT",
+          "price": 457.31,
+          "roe": 30.2,
+          "roic": 35.3,
+          "debt_equity": 0.13,
+          "current_ratio": 1.23,
+          "fcf": 66987000000.0,
+          "ncav_ps": -14.58,
+          "price_to_ncav": null,
+          "report_date": "2026-06-30"
+        },
+        "decisions": {
+          "Buffett": "KARAR: AL  \nBİLANÇO_NOTU: • ROE = %30.2 (15% üzeri)  \n• Debt/Equity = 0.13 (<0.5)  \n• Serbest Nakit Akışı = $66.987 Milyar (pozitif)  \n• Current Ratio = 1.23 (kısa vadeli likidite yeterli)  \nOWNER_EARNINGS_NOTU: Şirket, yılda 66.9 Milyar $ serbest nakit üreterek owner earnings’i güçlü bir şekilde destekliyor. Bu nakit, hem temettü ödemeleri hem de yeniden yatırım için bol bir kaynak sağlıyor.  \nGEREKÇE: Microsoft, yüksek ve sürdürülebilir ROE, düşük borç oranı ve devasa pozitif FCF ile klasik Buffett kriterlerini karşılıyor. Güçlü marka, bulut ve yazılım ekosistemi sayesinde ekonomik hendek de sağlamdır.",
+          "Munger": "KARAR: AL  \nKALİTE_NOTU: A | ROIC %35.3, güçlü serbest nakit akışı ve düşük borç/özsermaye oranı, iş modeli 10 yıl sonra da sürdürülebilir rekabet avantajı sunuyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil; düşük (0.13) debt‑equity oranı yüksek kârlılığı borçla desteklemiyor.  \nTERSİNE_DÜŞÜNME:  \n1. Antitröst ve düzenleyici baskılar, Microsoft’un bulut ve yazılım pazarındaki hâkimiyetini sınırlayabilir.  \n2. Bulut altyapısı ve yapay zeka rekabetinde rakiplerin (AWS, Google Cloud vb.) fiyat ve yenilik avantajları marjları eritebilir.  \n3. Küresel ekonomik yavaşlama, kurumsal BT harcamalarını azaltarak gelir büyümesini yavaşlatabilir.  \nGEREKÇE: Microsoft, yüksek ROIC ve güçlü nakit üretimiyle kaliteli bir işletme sergiliyor; düşük finansal kaldıraç riski ek bir güvenlik katmanı sağlıyor. Ancak, düzenleyici riskler, artan rekabet ve makroekonomik belirsizlikler potansiyel kayıp nedenleri olarak izlenmeli.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -14.58, fiyat/NCAV = -31.38, cari oran = 1.23  \nGEREKÇE: NCAV per hisse negatif (-14.58) ve cari oran 1.23 (<2) olduğu için güvenlik marjı yoktur."
+        }
       }
     ],
     "last_report_date": "2026-06-30"
@@ -509,6 +529,26 @@
           "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU: • ROE = -%11.9 (negatif)  \n• Borç/Özsermaye = 3.35 (yüksek)  \n• Cari Oran = 0.97 (düşük)  \n• Serbest Nakit Akışı = 5.33 Milyar TL (pozitif)  \nOWNER_EARNINGS_NOTU: FCF pozitif olsa da, negatif ROE ve yüksek borç seviyesi, sürdürülebilir owner earnings’in desteklenmediğini gösteriyor.  \nGEREKÇE: Şirketin kârlılığı zayıf ve finansal yapısı riskli; ekonomik hendek oluşturacak güçlü bir rekabet avantajı görünmüyor.  \nİZLEME_NOTU:",
           "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: C | Negatif ROE, düşük ROIC ve yüksek borç/özsermaye oranı işin temel kalitesini zayıflatıyor.  \nKALDIRAÇ_KONTROLÜ: ROE negatif olduğu için kaldıraç bir pozitif sürükleyici değil, aksine borç yükü getirileri eritecek.  \nTERSİNE_DÜŞÜNME:  \n1. Yüksek borç/özsermaye oranı (%335) faiz ödemelerinde artış ve temerrüt riskine yol açabilir.  \n2. Negatif ROE (%‑11,9) işletmenin özsermayesine değer katmadığını, kâr üretmediğini gösterir.  \n3. Cari oran 0,97 olması likidite sıkıntısına işaret eder; kısa vadeli yükümlülükleri karşılamakta zorlanabilir.  \nGEREKÇE: Şirketin kârlılık ve sermaye verimliliği beklentilerin çok altında ve finansal yapısı riskli. Bu kombinasyon, uzun vadeli sürdürülebilir büyüme ve değer yaratma potansiyelini ciddi şekilde kısıtlar.  \nİZLEME_NOTU:",
           "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -208.61, fiyat/NCAV = -0.27, cari oran = 0.97  \nGEREKÇE: NCAV/hisse negatif (-208.61) ve cari oran 0.97 (<2)  \nİZLEME_NOTU:"
+        }
+      },
+      {
+        "date": "2027-01-01",
+        "metrics": {
+          "ticker": "ARCLK.IS",
+          "price": 57.5,
+          "roe": -11.9,
+          "roic": 13.3,
+          "debt_equity": 3.35,
+          "current_ratio": 0.97,
+          "fcf": 5334967000.0,
+          "ncav_ps": -208.61,
+          "price_to_ncav": null,
+          "report_date": "2025-12-31"
+        },
+        "decisions": {
+          "Buffett": "KARAR: ALMAM  \nBİLANÇO_NOTU:  \n- ROE: -%11.9 (negatif)  \n- Borç/Özsermaye: 3.35 (yüksek)  \n- Cari Oran: 0.97 (düşük)  \n- Serbest Nakit Akışı: 5.33 Milyar TL (pozitif)  \n\nOWNER_EARNINGS_NOTU: FCF pozitif ve şirket nakit üretiyor, ancak yüksek borç ve negatif ROE sahibi kazançlarını sürdürülebilir kılmıyor.  \n\nGEREKÇE: ROE ve borç/özkaynak oranları uzun vadeli sahiplik için istenen kaliteyi karşılamıyor; ekonomik hendek ve owner earnings desteği zayıf.",
+          "Munger": "KARAR: ALMAM  \nKALİTE_NOTU: C | Şirketin ROIC'i %13.3, hedef %15'in altında ve ROE -%11.9, bu da temel karlılık sorunlarını gösteriyor.  \nKALDIRAÇ_KONTROLÜ: ROE kaldıraç kaynaklı değil, işletmenin kârsızlığı ve yüksek borç seviyesi nedeniyle negatif.  \nTERSİNE_DÜŞÜNME:  \n1. Yüksek borç/özsermaye oranı (%335) faiz yükümlülüklerini artırarak nakit akışını boşa çıkarabilir.  \n2. Negatif ROE, şirketin özsermayesini erittiğini ve sürdürülebilir bir kâr üretemediğini gösterir.  \n3. 0.97 lik cari oran, likidite sıkıntısına işaret eder; kısa vadeli borçları karşılamakta zorlanabilir.  \nGEREKÇE: İş modelinin uzun vadeli dayanıklılığı şüpheli ve finansal yapısı riskli. Bu nedenle yatırımcıların bu hisseye yönelmesi önerilmez.",
+          "Graham": "KARAR: ALMAM  \nBİLANÇO_NOTU: NCAV/hisse = -208.61, fiyat/NCAV = N/A, cari oran = 0.97  \nGEREKÇE: NCAV negatif ve cari oran 2’nin altında."
         }
       }
     ],
